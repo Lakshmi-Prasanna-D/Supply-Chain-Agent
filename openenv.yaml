@@ -1,0 +1,6 @@
+name: supply-chain-agent
+version: "1.0.0"
+category: decision-making
+description: "Contextual bandit matching supply chain issues (fraud, delays) to deterministic resolutions."
+entry_endpoint: "/reset"
+action_space: ["escalate_shipping", "reroute_order", "notify_customer", "do_nothing"]

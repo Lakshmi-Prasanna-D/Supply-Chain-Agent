@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+pydantic
+google-genai
+python-dotenv
+pytest
+openenv
+openenv-core
